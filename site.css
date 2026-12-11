@@ -1,0 +1,7 @@
+:root{color-scheme:light;font:17px/1.65 system-ui,sans-serif;color:#202b26;background:#f3f3ed}
+body{margin:0}header{background:#17372f;color:#fffef8}header .wrap{display:flex;gap:1.25rem;flex-wrap:wrap;align-items:center;padding-block:1rem}
+.wrap{width:min(46rem, calc(100% - 2.5rem));margin:auto}header a{color:inherit;text-underline-offset:.25em}
+.brand{font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.6rem}
+.brand img{width:2rem;height:2rem;border-radius:.35rem}main{padding-block:2.5rem 4rem}
+h1,h2{font:500 2rem/1.15 Georgia,serif;letter-spacing:-.025em}h1{font-size:clamp(2.5rem,8vw,4rem);margin:.65rem 0 1.2rem}h2{margin-top:2rem}
+a{color:#23553f;text-underline-offset:.25em}li+li{margin-top:.55rem}
